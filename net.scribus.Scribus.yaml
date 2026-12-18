@@ -46,8 +46,8 @@ modules:
           - /man
         sources:
           - type: archive
-            url: https://prdownloads.sourceforge.net/tcl/tcl8.6.17-src.tar.gz
-            sha256: a3903371efcce8a405c5c245d029e9f6850258a60fa3761c4d58995610949b31
+            url: https://prdownloads.sourceforge.net/tcl/tcl8.6.19-src.tar.gz
+            sha256: 667c2d3302c90d9d8c7285a3de744ee8ad97e725b959b4049a0f45a1d7a65238
             x-checker-data:
               type: anitya
               project-id: 4941
@@ -66,8 +66,8 @@ modules:
           - /man
         sources:
           - type: archive
-            url: https://prdownloads.sourceforge.net/tcl/tk8.6.17-src.tar.gz
-            sha256: e4982df6f969c08bf9dd858a6891059b4a3f50dc6c87c10abadbbe2fc4838946
+            url: https://prdownloads.sourceforge.net/tcl/tk8.6.19-src.tar.gz
+            sha256: 819e4b60ff0ff37595673d69848a90377503366728a310ec9c7af0ef4eb7d013
             x-checker-data:
               type: anitya
               project-id: 11426
