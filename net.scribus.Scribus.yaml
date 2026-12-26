@@ -406,8 +406,8 @@ modules:
       - rm -rf /app/share/icons/hicolor/1024x1024
     sources:
       - type: archive
-        url: https://downloads.sourceforge.net/project/scribus/scribus/1.6.5/scribus-1.6.5.tar.xz
-        sha256: 09bdb736a8ff8a437191458a36d847cc0adeca0fc059cf696474e0ba6f59ac6a
+        url: https://downloads.sourceforge.net/project/scribus/scribus/1.6.7/scribus-1.6.7.tar.xz
+        sha256: 8c0c25b7afe0117d681a1d5e8cdc3652b72682f907cdeb30ded50a9b30bb50bf
       - type: patch
         paths:
           - patches/scribus-appdata.patch
