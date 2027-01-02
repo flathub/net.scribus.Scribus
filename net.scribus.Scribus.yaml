@@ -426,6 +426,8 @@ modules:
           url-template: https://ffmpeg.org/releases/ffmpeg-$version.tar.xz
           versions:
             <: '5'
+      - type: patch
+        path: patches/ffmpeg-as-fix.patch
 
   - name: osg
     buildsystem: cmake-ninja
