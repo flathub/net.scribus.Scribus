@@ -427,7 +427,7 @@ modules:
           versions:
             <: '5'
       - type: patch
-        path: patches/ffmpeg-as-fix.patch
+        path: patches/ffmpeg-nvenc-fix.patch
 
   - name: osg
     buildsystem: cmake-ninja
