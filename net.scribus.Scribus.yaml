@@ -76,6 +76,7 @@ modules:
 
   - name: podofo
     buildsystem: cmake-ninja
+    builddir: true
     config-opts:
       - -DPODOFO_BUILD_LIB_ONLY=1
     sources:
