@@ -121,8 +121,8 @@ modules:
   - name: boost
     buildsystem: simple
     build-commands:
-      - mkdir -p /app/include
-      - mv boost /app/include
+      - ./bootstrap.sh --prefix=/app --with-libraries=container
+      - ./b2 -j $FLATPAK_BUILDER_N_JOBS install
     sources:
       - type: archive
         url: https://archives.boost.io/release/1.93.0/source/boost_1_93_0.tar.gz
@@ -131,8 +131,6 @@ modules:
           type: anitya
           project-id: 6845
           url-template: https://archives.boost.io/release/$version/source/boost_${version0}_${version1}_${version2}.tar.gz
-    cleanup:
-      - '*'
 
   - name: poppler
     buildsystem: cmake-ninja
