@@ -180,7 +180,6 @@ modules:
       - --disable-dbus
       - --disable-gtk
       - --disable-static
-      - --enable-dynamic
       - --with-drivers=FILES
     sources:
       - type: archive
